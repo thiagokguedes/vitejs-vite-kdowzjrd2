@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daycoval Advisory — Alocação Estratégica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Century Gothic"', 'CenturyGothic', 'Futura', 'sans-serif'],
+              century: ['"Century Gothic"', 'CenturyGothic', 'Futura', 'sans-serif'],
+            },
+            colors: {
+              daycoval: {
+                primary: '#001C55',
+                light: '#D7E4FF',
+                black: '#1B1C1E',
+                gray: '#8990A3',
+                accent: '#FCAF17',
+                chartGreen: '#50A36D',
+                chartBlue: '#4A61B0',
+                chartRaf: '#5F90A7',
+                chartBrown: '#C16753',
+                vibrantBlue: '#1B43BB',
+                tertiaryBlue: '#0088CA',
+              }
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(0, 28, 85, 0.08)',
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F5F7FA;
+        color: #1B1C1E;
+        font-family: 'Century Gothic', CenturyGothic, Futura, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .font-century {
+        font-family: 'Century Gothic', CenturyGothic, Futura, sans-serif !important;
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.4s ease-out;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #1B43BB; border-radius: 10px; }
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-track { background: #f1f1f1; }
+      ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+      @media print {
+        @page { margin: 0; size: A4; }
+        body { background: white; }
+        .no-print { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
